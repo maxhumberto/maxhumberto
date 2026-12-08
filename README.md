@@ -1,100 +1,165 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0000FF&height=120&section=header"/>
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=180&section=header&text=Humberto%20Silva%20Lucas&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Cloud%20%7C%20DevOps%20%7C%20Data%20%7C%20Artificial%20Intelligence&descAlignY=55&descSize=15"/>
 
+<a href="https://github.com/maxhumberto">
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hello,+I'm+Humberto+Silva+Lucas.;I'm+from+Brazil.;Computer+Science+graduate.;Postgraduate+in+Cloud+Computing.;Postgraduate+in+AI+%26+Data+Science.;Google+Cloud+Certified.;Welcome+to+my+GitHub!"/>
+</a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=87CEEB&size=35&center=true&vCenter=true&width=1000&lines=Hello,+My+Name+is+Humberto+Silva+Lucas.;I'm+from+Brazil.+;I'm+a+Computer+Science+graduate.;I+hold+postgraduate+degrees+in+Cloud+Computing+and+AI+%26+Data+Science.;Be+Welcome!+:%29)](https://git.io/typing-svg)
+[![GitHub](https://img.shields.io/badge/GitHub-maxhumberto-181717?style=for-the-badge&logo=github)](https://github.com/maxhumberto)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/humbertosilvalucas/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maxhumberto.github.io/humbertoSLucas.github.io/)
 
-
-![maxhumberto's GitHub stats](https://github-stats-extended.vercel.app/api?username=maxhumberto&show_icons=true&theme=blue-green ) <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=maxhumberto&layout=compact&hide_border=true&langs_count=22&title_color=87CEEB&text_color=00FA9A&bg_color=0d1117" />
-
-
-
-
-
----
-
-[![Ashutosh's github activity graph](https://github-act-graph.rodriaum.com/graph?username=maxhumberto&bg_color=0d1117&&color=B0E0E6&line=87CEEB&point=00FF00&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
-
-
-<p align="center">
-<!-- GitHub Profile Trophy removido: a instância pública do serviço está desativada. -->
-  
-</p>
-
-
-<!--START_SECTION:waka-->
-
-<!--END_SECTION:waka-->
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/cloud.svg" alt="cloud" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/datascience.svg" alt="datascience" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/npm.svg" alt="npm" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/tools/visualstudio_code.svg" alt="vscode" style="vertical-align:top; margin:4px">
-</p>
-
- 
- ### - What i do
-
-
-<br />
-
-<p align="center">
-   <img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" />
-   </p>
-   
-   
-<br />
-
-
----
-<div> 
-  <a href="https://instagram.com/1bertosp" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:maxhumberto@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/humberto-da-silva-lucas/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- <a href="https://www.facebook.com/beto.1humberto"/target="blank"><img src="https://img.shields.io/badge/-FaceBook-003791?style=for-the-badge&logo=Facebook&logoColor=white" target="_blank"></a>
- 
-  
- 
 </div>
 
+---
 
+# Humberto Silva Lucas
+
+**Computer Scientist | Cloud • DevOps • Data • AI**
+
+Technology, innovation and the development of intelligent solutions.
+
+- Google Cloud Certified
+- Cloud Computing
+- Data & Artificial Intelligence
+
+## 👨‍💻 About Me
+
+Computer Scientist with postgraduate degrees in **Artificial Intelligence & Data Science** and **Corporate Cloud Computing**.
+
+Google Cloud Certified, interested in designing, developing and improving technology solutions involving cloud infrastructure, automation, data engineering and artificial intelligence.
+
+I enjoy exploring different technologies, solving problems and connecting knowledge across multiple areas of IT.
+
+**Areas of interest:**
+- ☁️ Cloud Computing & Cloud Architecture
+- ⚙️ DevOps, Infrastructure & Automation
+- 📊 Data Engineering & Analytics
+- 🤖 Artificial Intelligence & Machine Learning
+- 💻 Software Development & Integration
+- 🔐 Cloud Security & Technology Solutions
+
+## 🎓 Education & Certification
+
+- 🎓 Bachelor's Degree in Computer Science
+- 🎓 Postgraduate Degree in Artificial Intelligence & Data Science
+- 🎓 Postgraduate Degree in Corporate Cloud Computing
+- ☁️ Google Cloud Certified
+
+## 🚀 Featured Projects
+
+### ☁️ Cloud Computing & Architecture
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Azure Cloud Architecture](https://github.com/maxhumberto/Arquiteturas_Azure) | Cloud architecture, resource management, networking and access control. | Azure, VNet, IAM, RBAC |
+| [E-Commerce Cloud Storage](https://github.com/maxhumberto/armazenando_dados_E-Commerce_Cloud) | Cloud storage and database integration for an e-commerce scenario. | Azure SQL, Blob Storage, Python |
+
+### 🤖 Artificial Intelligence & Data
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Computer Vision with Azure](https://github.com/maxhumberto/cvisionIA) | Image analysis, facial detection and text extraction. | Azure AI, Computer Vision, OCR |
+| [Azure AI Search](https://github.com/maxhumberto/AISearch) | Document ingestion, intelligent indexing and contextual search. | Azure AI Search, Blob Storage |
+| [AWS SageMaker Stock Forecast](https://github.com/maxhumberto/lab-aws-sagemaker-canvas-estoque) | Practical machine learning lab for inventory forecasting. | AWS, SageMaker Canvas |
+
+### 💻 Software Development
+
+| Project | Description | Technologies |
+|---|---|---|
+| [Pokédex](https://github.com/maxhumberto/js-developer-pokedex) | Web application developed as a JavaScript project. | JavaScript, HTML, CSS |
+
+## 🛠️ Technologies & Tools
+
+### Cloud Platforms
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+### DevOps & Infrastructure
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### Data & Artificial Intelligence
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+### Development & Databases
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
-<br />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=maxhumberto&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
 
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=maxhumberto&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 
 </div>
 
--![fast-typing](https://user-images.githubusercontent.com/89258525/200733040-bb02a4f2-b1ea-476c-a844-751e96cac65c.gif)
---
+<div align="center">
 
-<h3 align="center">👁️ VISITAS AO PERFIL</h3>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=maxhumberto&label=VISITAS&color=0e75b6&style=for-the-badge" alt="Visitas ao perfil"/>
-</p>
+<img width="95%" src="https://github-act-graph.rodriaum.com/graph?username=maxhumberto&bg_color=0d1117&color=58a6ff&line=2563eb&point=ffffff&area=true&hide_border=true" />
 
+</div>
 
+---
 
+## 🐍 Contribution Activity
 
+<div align="center">
 
+<img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+
+</div>
+
+---
+
+## 💡 What I Do
+
+<div align="center">
+<img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" alt="Technology and coding animation"/>
+</div>
+
+---
+
+## 📫 Let's Connect!
+
+I'm interested in technology, innovation, collaboration and opportunities to develop solutions that make a difference.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/humbertosilvalucas/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxhumberto@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=googlechrome)](https://maxhumberto.github.io/humbertoSLucas.github.io/)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=maxhumberto&label=PROFILE+VIEWS&color=2563EB&style=flat-square)
+
+<img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=100&section=footer"/>
