@@ -32,7 +32,7 @@
 
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=maxhumberto&theme=onedark&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
+<!-- GitHub Profile Trophy removido: a instância pública do serviço está desativada. -->
   
 </p>
 
