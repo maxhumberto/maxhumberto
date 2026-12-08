@@ -89,11 +89,10 @@
 -![fast-typing](https://user-images.githubusercontent.com/89258525/200733040-bb02a4f2-b1ea-476c-a844-751e96cac65c.gif)
 --
 
-<h1>
-Visitors: <p align="center">   <img alingn="center" src="https://profile-counter.glitch.me/maxhumberto/count.svg" /></p>
-</h1>
-
-
+<h3 align="center">👁️ VISITAS AO PERFIL</h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=maxhumberto&label=VISITAS&color=0e75b6&style=for-the-badge" alt="Visitas ao perfil"/>
+</p>
 
 
 
