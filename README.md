@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=180&section=header&text=Humberto%20Silva%20Lucas&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Cloud%20%7C%20DevOps%20%7C%20Data%20%7C%20Artificial%20Intelligence&descAlignY=55&descSize=15"/>
+<img width="100%" src="https://raw.githubusercontent.com/maxhumberto/maxhumberto/main/assets/ai-neural-brain.svg" alt="Animated AI neural brain with luminous connections"/>
 
 <a href="https://github.com/maxhumberto">
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hello,+I'm+Humberto+Silva+Lucas.;I'm+from+Brazil.;Computer+Science+graduate.;Postgraduate+in+Cloud+Computing.;Postgraduate+in+AI+%26+Data+Science.;Google+Cloud+Certified.;Welcome+to+my+GitHub!"/>
@@ -162,4 +162,3 @@ I'm interested in technology, innovation, collaboration and opportunities to dev
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=100&section=footer"/>
